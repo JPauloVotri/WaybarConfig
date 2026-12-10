@@ -251,11 +251,6 @@ window#waybar.empty #window {
     color: @secondary;
 }
 
-#custom-updates.pending-updates {
-    animation-name: blink-update;
-    animation-duration: 3s;
-}
-
 #idle_inhibitor {
     color: @peach;
 }
